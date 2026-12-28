@@ -1,0 +1,18 @@
+@host = http://localhost:5080
+
+### Customer order history
+GET {{host}}/api/v1/customers/1/orders
+
+### Support agent order lookup
+GET {{host}}/api/v1/support/customers/1/orders
+
+### Customer account statement
+GET {{host}}/api/v1/customers/1/statement
+
+### Cancel a pending order
+POST {{host}}/api/v1/orders/1003/cancel
+Content-Type: application/json
+
+{
+  "reason": "Ordered twice"
+}
