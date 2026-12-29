@@ -1,6 +1,6 @@
 # Module 4: Vertical slices
 
-**Time:** 60 minutes
+**Time:** 25 minutes
 
 ## The analogy
 

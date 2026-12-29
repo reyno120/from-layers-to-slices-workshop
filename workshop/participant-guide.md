@@ -23,18 +23,18 @@ If `dotnet test` complains about VSTest, you’re running it from outside `works
 
 | Step | Do this | Time |
 | --- | --- | --- |
-| 1 | [Start with a question](#start-with-a-question) | 15 min |
-| 2 | Read [Layered and Clean Architecture refresher](modules/01-layered-architecture.md) | 30 min |
-| 3 | Read [Where layers hurt](modules/02-where-layers-hurt.md) | 20 min |
-| 4 | **[Lab 1: Make a change in a layered application](labs/lab-1-layered-app/README.md)** | 70 min |
-| 5 | Read [Debrief and the repository anti-pattern](modules/03-repository-anti-pattern.md) (after Lab 1) | 30 min |
-| 6 | Read [Vertical slices](modules/04-vertical-slices.md) | 60 min |
-| 7 | Read [Where coupling belongs](modules/05-where-coupling-belongs.md) | 30 min |
+| 1 | [Start with a question](#start-with-a-question) | 10 min |
+| 2 | Read [Layered and Clean Architecture refresher](modules/01-layered-architecture.md) | 15 min |
+| 3 | Read [Where layers hurt](modules/02-where-layers-hurt.md) | 15 min |
+| 4 | **[Lab 1: Make a change in a layered application](labs/lab-1-layered-app/README.md)** | 60 min |
+| 5 | Read [Debrief and the repository anti-pattern](modules/03-repository-anti-pattern.md) (after Lab 1) | 10 min |
+| 6 | Read [Vertical slices](modules/04-vertical-slices.md) | 25 min |
+| 7 | Read [Where coupling belongs](modules/05-where-coupling-belongs.md) | 15 min |
 | 8 | **[Lab 2: Refactor to vertical slices](labs/lab-2-vertical-slices/README.md)** | 90 min |
-| 9 | Read [Benefits, trade-offs, and closing](modules/06-benefits-trade-offs-and-closing.md) | 45 min |
+| 9 | Read [Benefits, trade-offs, and closing](modules/06-benefits-trade-offs-and-closing.md) | 15 min |
 | 10 | Keep the [one-page takeaway](takeaway.md) | |
 
-That’s about 6.5 hours. If you’re working alone, spread it over a few sittings; the end of each step is a good place to stop.
+That’s about 4 hours of work. If you’re working alone, spread it over a few sittings; the end of each step is a good place to stop.
 
 ## Start with a question
 

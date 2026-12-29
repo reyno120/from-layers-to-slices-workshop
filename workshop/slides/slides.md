@@ -90,7 +90,7 @@ They can be combined.
 
 > Customers shouldn’t see cancelled orders in their order history.
 
-70 minutes
+60 minutes
 
 ---
 

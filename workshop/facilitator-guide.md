@@ -15,23 +15,24 @@ The written modules and labs are the source of truth. The [slides](slides/slides
 
 ## Schedule
 
-6.5 hours of content, or an eight-hour day with lunch and two breaks.
+5 hours 45 minutes of content, plus a 30-minute buffer. With lunch and two breaks, that fits an eight-hour day.
 
 | Session | Length | Material |
 | --- | --- | --- |
 | Welcome and framing | 15 min | [Opening demo](#opening-demo) |
-| Module 1: Layered and Clean Architecture refresher | 30 min | [Module](modules/01-layered-architecture.md) |
-| Module 2: Where layers hurt | 20 min | [Module](modules/02-where-layers-hurt.md) |
+| Module 1: Layered and Clean Architecture refresher | 20 min | [Module](modules/01-layered-architecture.md) |
+| Module 2: Where layers hurt | 15 min | [Module](modules/02-where-layers-hurt.md) |
 | Break | 15 min | |
-| **Lab 1** | 70 min | [Lab](labs/lab-1-layered-app/README.md) |
+| **Lab 1** | 60 min | [Lab](labs/lab-1-layered-app/README.md) |
 | Module 3: Debrief and the repository question | 30 min | [Module](modules/03-repository-anti-pattern.md) |
 | Lunch | 60 min | |
-| Module 4: Vertical slices | 60 min | [Module](modules/04-vertical-slices.md) |
-| Module 5: Where coupling belongs | 30 min | [Module](modules/05-where-coupling-belongs.md) |
+| Module 4: Vertical slices | 45 min | [Module](modules/04-vertical-slices.md) |
+| Module 5: Where coupling belongs | 25 min | [Module](modules/05-where-coupling-belongs.md) |
 | Break | 15 min | |
 | **Lab 2** | 90 min | [Lab](labs/lab-2-vertical-slices/README.md) |
 | Module 6: Benefits and patterns that fit slices | 20 min | [Module](modules/06-benefits-trade-offs-and-closing.md#benefits-for-delivery-and-teams) |
-| Module 6: Costs, adoption and close | 25 min | [Module](modules/06-benefits-trade-offs-and-closing.md#costs) |
+| Module 6: Costs, adoption and close | 25 min | [Slides](slides/slides.md) (Costs and Adopting it), then [Module](modules/06-benefits-trade-offs-and-closing.md) |
+| Buffer | 30 min | Questions, overruns, or extra discussion |
 | End | | |
 
 **If time runs short, cut the optional items first:** the Lab 1 stretch goal, the [note on folder layout](modules/04-vertical-slices.md#a-note-on-layout) and the Lab 2 stretch goal.
@@ -98,7 +99,7 @@ If the live demo fails, walk through the table above with the slides. Also recor
 
 ## Lab 1
 
-**Suggested pacing (70 min):** setup 5, warm-up 10, ticket 15, explain failures 15, fix and count 20, buffer 5.
+**Suggested pacing (60 min):** setup 5, warm-up 10, ticket 5, explain failures 15, fix and count 20, buffer 5.
 
 ### The trap
 

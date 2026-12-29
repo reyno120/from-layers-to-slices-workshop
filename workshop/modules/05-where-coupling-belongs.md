@@ -1,6 +1,6 @@
 # Module 5: Where coupling belongs
 
-**Time:** 30 minutes
+**Time:** 15 minutes
 
 > Coupling isn’t bad. What matters is where you put it.
 

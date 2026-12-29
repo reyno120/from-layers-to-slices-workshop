@@ -1,6 +1,6 @@
 # Module 1: Layered and Clean Architecture refresher
 
-**Time:** 30 minutes
+**Time:** 15 minutes
 
 ## Traditional N-layer
 

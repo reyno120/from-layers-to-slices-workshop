@@ -1,6 +1,6 @@
 # Module 2: Where layers hurt
 
-**Time:** 20 minutes
+**Time:** 15 minutes
 
 Layered architecture organizes code by what it **is**: a controller, a service, a repository. Most work arrives organized by what it **does**: show order history, cancel an order. The friction comes from that mismatch.
 

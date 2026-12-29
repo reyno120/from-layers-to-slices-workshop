@@ -1,6 +1,6 @@
 # Module 6: Benefits, trade-offs, and closing
 
-**Time:** 45 minutes
+**Time:** 15 minutes
 
 ## Benefits for delivery and teams
 

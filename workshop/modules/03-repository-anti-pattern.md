@@ -1,6 +1,6 @@
 # Module 3: Debrief and the repository anti-pattern
 
-**Time:** 30 minutes
+**Time:** 10 minutes
 
 > Do [Lab 1](../labs/lab-1-layered-app/README.md) before reading this. It gives away the answer.
 
