@@ -10,11 +10,11 @@ You’ll start from the **original** code, without your Lab 1 change. Move each 
 - **Old and new run side by side.** Move one feature at a time, and run the tests after each move.
 - **Delete layer code only when nothing uses it.**
 - **Don’t change the HTTP contract** while refactoring. Same routes, same field names, same status codes.
-- **No new libraries.** Standard ASP.NET Core MVC controllers. No mediator.
+- **No new libraries.** Stick with plain ASP.NET Core MVC controllers, and skip the mediator.
 
 ### A suggested layout
 
-The reference solutions use this layout. It’s the facilitator’s preference, not a requirement. What matters is the slice boundaries and the behavior.
+The reference solutions use this layout. It’s the facilitator’s preference, not a requirement. The slice boundaries and the behavior are what count.
 
 ```text
 src/Shop.Api/Endpoints/

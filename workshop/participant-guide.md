@@ -8,8 +8,8 @@ Work through the workshop in this order, on your own or alongside a live session
 2. Build a feature as a self-contained slice in any application.
 3. Decide what belongs in a slice, in the domain, or in shared infrastructure.
 4. Recognize what code should be duplicated rather than shared to avoid coupling.
-4. Refactor a layered application to slices one feature at a time.
-5. Say when vertical slices are a poor fit.
+5. Refactor a layered application to slices one feature at a time.
+6. Say when vertical slices are a poor fit.
 
 Out of scope: complex domain modeling, advanced CQRS, materialized views and projections.
 
@@ -40,7 +40,7 @@ That’s about 6.5 hours. If you’re working alone, spread it over a few sittin
 
 > When you need to make a simple change to an endpoint or feature, has anyone had to do something like this?
 
-Open the [Lab 1 solution](labs/lab-1-layered-app/README.md) and suppose you’ve been asked to **add a tracking number to the order history response**.
+Open the [Lab 1 starting code](labs/lab-1-layered-app/) and suppose you’ve been asked to **add a tracking number to the order history response**.
 
 Don’t implement it. Starting at `OrdersController`, follow the change through the code and note every place you’d need to inspect or edit.
 

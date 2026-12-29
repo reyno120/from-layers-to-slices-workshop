@@ -44,7 +44,7 @@ Organizing applications by feature
 - Vertical slices and REPR
 - Where coupling belongs
 - **Lab 2:** refactor to slices
-- Trade-offs and adoption
+- Benefits, trade-offs and closing
 
 ---
 
@@ -112,9 +112,9 @@ A general-purpose repository used as an application query layer, centralizing un
 
 ## Two ways it grows
 
-**Do-everything method:** flags and optional parameters (SRP, OCP)
+**Do-everything method:** flags and optional parameters (too many reasons to change)
 
-**Method explosion:** `GetXWithY`, `GetXWithYAndZ`… (cohesion, ISP)
+**Method explosion:** `GetXWithY`, `GetXWithYAndZ`… (low cohesion, a wide interface)
 
 ---
 
@@ -185,7 +185,7 @@ Refactor to slices. Ship the same ticket. Add `CancelOrder`.
 
 - Similar code may drift apart
 - A shared rule can be missed
-- Handlers can swell into transaction scripts
+- Endpoints can swell into transaction scripts
 - Consistency depends on team conventions
 - Some apps gain little
 

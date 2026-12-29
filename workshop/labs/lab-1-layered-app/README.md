@@ -2,7 +2,7 @@
 
 **Time:** 70 minutes · **Work:** alone or in pairs
 
-You’ve joined the team behind a small online store. A ticket has arrived. Implement it, then find out what it cost.
+You’ve joined the team behind a small online store. A ticket just landed on your desk. Implement it, then find out what it cost.
 
 ## The application
 

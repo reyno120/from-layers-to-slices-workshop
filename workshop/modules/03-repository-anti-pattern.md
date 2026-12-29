@@ -41,7 +41,7 @@ Task<List<Order>> GetOrdersAsync(
     CancellationToken ct = default);
 ```
 
-Flags and optional parameters serve many callers. The method takes on many reasons to change (violating the Single Responsibility SOLID principle), and each new case means editing it (violating the Open/Closed principle).
+Flags and optional parameters serve many callers. The method takes on many reasons to change, and each new case means editing it.
 
 ### The method explosion
 
@@ -53,13 +53,15 @@ GetOrderHistoryWithItemsSinceAsync
 GetOrderHistoryForStatementAsync
 ```
 
-The class loses cohesion, and every consumer depends on a fat interface it mostly doesn’t use (violating the Interface Segregation principle).
+The class loses cohesion, and every consumer depends on a wide interface it mostly doesn’t use.
 
 If you fixed Lab 1 with a new method or a flag, you took the first step down one of these paths. It was a reasonable step. The question is where the tenth one leaves you.
 
 ## Suggested position
 
 **Avoid general-purpose query repositories.** EF Core’s `DbContext` and `DbSet` already provide unit of work and repository behavior. Each read can query the database directly and ask for exactly what it needs.
+
+The strongest counterargument is the write side. A repository that loads and saves one aggregate protects an invariant, and that's a fair use. The trouble starts when the same repository also answers read questions for the whole application.
 
 ## Discuss
 

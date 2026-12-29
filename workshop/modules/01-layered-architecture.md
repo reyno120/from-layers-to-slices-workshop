@@ -57,7 +57,7 @@ Two separate decisions are easy to confuse:
 
 Clean Architecture governs **dependency direction**. Vertical slices govern **how code is grouped**. You can combine them: keep a `Domain` project that depends on nothing, and organize the application code by feature.
 
-The goal of this workshop is to question the traditional approach of **organizing by technical layer**: all the controllers in one place, all the services in another, all the repositories in a third.
+This workshop questions the habit of **organizing by technical layer**: all the controllers in one place, all the services in another, all the repositories in a third.
 
 ## Activity
 

@@ -11,7 +11,7 @@ Slices don’t remove coupling. They ask you to choose it on purpose.
 | Code | Where it goes | Why |
 | --- | --- | --- |
 | Business rules and invariants | Domain | A rule change **should** apply everywhere |
-| Logging, auth, validation pipeline, error handling | Cross-cutting infrastructure | Consistency is the goal |
+| Logging, auth, validation pipeline, error handling | Cross-cutting infrastructure | We want the same behavior everywhere. |
 | Queries, request and response shapes | The slice | They change for feature-specific reasons |
 | Code that merely looks alike | Duplicate it for now | It may diverge |
 
@@ -48,7 +48,7 @@ The refund calculation currently lives in the statement slice, because only the 
 
 ## Slices don’t call each other
 
-A slice shouldn’t call another slice’s handler. That rebuilds the shared-service problem in a new shape. Instead:
+A slice shouldn’t call another slice’s endpoint. That rebuilds the shared-service problem in a new shape. Instead:
 
 - move the shared rule into the domain, or
 - communicate through events.

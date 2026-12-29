@@ -17,22 +17,22 @@ The written modules and labs are the source of truth. The [slides](slides/slides
 
 6.5 hours of content, or an eight-hour day with lunch and two breaks.
 
-| Time | Session | Length | Material |
-| --- | --- | --- | --- |
-| 9:00 | Welcome and framing | 15 min | [Opening demo](#opening-demo) |
-| 9:15 | Module 1: Layered and Clean Architecture refresher | 30 min | [Module](modules/01-layered-architecture.md) |
-| 9:45 | Module 2: Where layers hurt | 20 min | [Module](modules/02-where-layers-hurt.md) |
-| 10:05 | Break | 15 min | |
-| 10:20 | **Lab 1** | 70 min | [Lab](labs/lab-1-layered-app/README.md) |
-| 11:30 | Module 3: Debrief and the repository question | 30 min | [Module](modules/03-repository-anti-pattern.md) |
-| 12:00 | Lunch | 60 min | |
-| 1:00 | Module 4: Vertical slices | 60 min | [Module](modules/04-vertical-slices.md) |
-| 2:00 | Module 5: Where coupling belongs | 30 min | [Module](modules/05-where-coupling-belongs.md) |
-| 2:30 | Break | 15 min | |
-| 2:45 | **Lab 2** | 90 min | [Lab](labs/lab-2-vertical-slices/README.md) |
-| 4:15 | Module 6: CQRS and other payoffs | 20 min | [Module](modules/06-benefits-trade-offs-and-closing.md#cqrs-and-other-payoffs) |
-| 4:35 | Module 6: Trade-offs, adoption and wrap-up | 25 min | [Module](modules/06-benefits-trade-offs-and-closing.md#costs) |
-| 5:00 | End | | |
+| Session | Length | Material |
+| --- | --- | --- |
+| Welcome and framing | 15 min | [Opening demo](#opening-demo) |
+| Module 1: Layered and Clean Architecture refresher | 30 min | [Module](modules/01-layered-architecture.md) |
+| Module 2: Where layers hurt | 20 min | [Module](modules/02-where-layers-hurt.md) |
+| Break | 15 min | |
+| **Lab 1** | 70 min | [Lab](labs/lab-1-layered-app/README.md) |
+| Module 3: Debrief and the repository question | 30 min | [Module](modules/03-repository-anti-pattern.md) |
+| Lunch | 60 min | |
+| Module 4: Vertical slices | 60 min | [Module](modules/04-vertical-slices.md) |
+| Module 5: Where coupling belongs | 30 min | [Module](modules/05-where-coupling-belongs.md) |
+| Break | 15 min | |
+| **Lab 2** | 90 min | [Lab](labs/lab-2-vertical-slices/README.md) |
+| Module 6: Benefits and patterns that fit slices | 20 min | [Module](modules/06-benefits-trade-offs-and-closing.md#benefits-for-delivery-and-teams) |
+| Module 6: Costs, adoption and close | 25 min | [Module](modules/06-benefits-trade-offs-and-closing.md#costs) |
+| End | | |
 
 **If time runs short, cut the optional items first:** the Lab 1 stretch goal, the [note on folder layout](modules/04-vertical-slices.md#a-note-on-layout) and the Lab 2 stretch goal.
 
@@ -135,8 +135,8 @@ The net total stays the same, because the charge and refund disappear together. 
 ### Fixes
 
 - **Filter in `OrderHistoryService`** ([`checkpoints/step-5`](labs/lab-1-layered-app/checkpoints/step-5)).
-- **Add a new repository method.** Welcome this. It sets up the “method explosion” in Module 3.
-- **Add a flag.** Welcome this too. It sets up the “do-everything method”.
+- **Add a new repository method.** Accept it. It sets up the “method explosion” in Module 3.
+- **Add a flag.** Accept it too. It sets up the “do-everything method”.
 
 ### Stretch goal
 
