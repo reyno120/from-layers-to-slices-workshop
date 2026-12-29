@@ -17,26 +17,26 @@ The written modules and labs are the source of truth. The [slides](slides/slides
 
 6.5 hours of content, or an eight-hour day with lunch and two breaks.
 
-| Time | Module | Length | Material |
+| Time | Session | Length | Material |
 | --- | --- | --- | --- |
-| 9:00 | 1. Welcome and framing | 15 min | [Opening demo](#opening-demo) |
-| 9:15 | 2. Layered and Clean Architecture refresher | 30 min | [Module](modules/01-layered-architecture.md) |
-| 9:45 | 3. Where layers hurt | 20 min | [Module](modules/02-where-layers-hurt.md) |
+| 9:00 | Welcome and framing | 15 min | [Opening demo](#opening-demo) |
+| 9:15 | Module 1: Layered and Clean Architecture refresher | 30 min | [Module](modules/01-layered-architecture.md) |
+| 9:45 | Module 2: Where layers hurt | 20 min | [Module](modules/02-where-layers-hurt.md) |
 | 10:05 | Break | 15 min | |
-| 10:20 | 4. **Lab 1** | 70 min | [Lab](labs/lab-1-layered-app/README.md) |
-| 11:30 | 5. Debrief and the repository question | 30 min | [Module](modules/03-repository-anti-pattern.md) |
+| 10:20 | **Lab 1** | 70 min | [Lab](labs/lab-1-layered-app/README.md) |
+| 11:30 | Module 3: Debrief and the repository question | 30 min | [Module](modules/03-repository-anti-pattern.md) |
 | 12:00 | Lunch | 60 min | |
-| 1:00 | 6. Vertical slices | 60 min | [Module](modules/04-vertical-slices.md) |
-| 2:00 | 7. Where coupling belongs | 30 min | [Module](modules/05-where-coupling-belongs.md) |
+| 1:00 | Module 4: Vertical slices | 60 min | [Module](modules/04-vertical-slices.md) |
+| 2:00 | Module 5: Where coupling belongs | 30 min | [Module](modules/05-where-coupling-belongs.md) |
 | 2:30 | Break | 15 min | |
-| 2:45 | 8. **Lab 2** | 90 min | [Lab](labs/lab-2-vertical-slices/README.md) |
-| 4:15 | 9. CQRS and other payoffs | 20 min | [Module](modules/06-cqrs-and-trade-offs.md) |
-| 4:35 | 10. Trade-offs, adoption and wrap-up | 25 min | [Module](modules/06-cqrs-and-trade-offs.md#costs) |
+| 2:45 | **Lab 2** | 90 min | [Lab](labs/lab-2-vertical-slices/README.md) |
+| 4:15 | Module 6: CQRS and other payoffs | 20 min | [Module](modules/06-benefits-trade-offs-and-closing.md#cqrs-and-other-payoffs) |
+| 4:35 | Module 6: Trade-offs, adoption and wrap-up | 25 min | [Module](modules/06-benefits-trade-offs-and-closing.md#costs) |
 | 5:00 | End | | |
 
 **If time runs short, cut the optional items first:** the Lab 1 stretch goal, the [note on folder layout](modules/04-vertical-slices.md#a-note-on-layout) and the Lab 2 stretch goal.
 
-Have attendees hold off on Module 5 until they’ve finished Lab 1. It gives away the answer.
+Have attendees hold off on Module 3 until they’ve finished Lab 1. It gives away the answer.
 
 ## Opening demo
 
@@ -86,12 +86,12 @@ Invite a few examples from attendees’ own work.
 
 If the live demo fails, walk through the table above with the slides. Also record the navigation during rehearsal, so you can play it.
 
-## Module 2: Layered and Clean Architecture refresher
+## Module 1: Layered and Clean Architecture refresher
 
 - Ask who works in N-layer, who works in Clean Architecture, and who isn’t sure.
 - Land the key distinction: Clean Architecture governs **dependency direction**; vertical slices govern **how code is grouped**. They can be combined. The target today is organizing by technical layer, not Clean Architecture.
 
-## Module 3: Where layers hurt
+## Module 2: Where layers hurt
 
 - Ask for a story about a change that broke something unrelated.
 - Don’t mention repositories being shared in the sample app.
@@ -135,26 +135,26 @@ The net total stays the same, because the charge and refund disappear together. 
 ### Fixes
 
 - **Filter in `OrderHistoryService`** ([`checkpoints/step-5`](labs/lab-1-layered-app/checkpoints/step-5)).
-- **Add a new repository method.** Welcome this. It sets up the “method explosion” in Module 5.
+- **Add a new repository method.** Welcome this. It sets up the “method explosion” in Module 3.
 - **Add a flag.** Welcome this too. It sets up the “do-everything method”.
 
 ### Stretch goal
 
 Removing `Status` from `OrderDto` takes it away from the support lookup as well. The reference solution ([`checkpoints/stretch`](labs/lab-1-layered-app/checkpoints/stretch)) gives customer history its own DTO.
 
-## Module 5: Debrief and the repository question
+## Module 3: Debrief and the repository question
 
 - Who broke what? Who avoided it, and what did that cost?
 - Be precise about scope: the anti-pattern is a general-purpose repository used as an application query layer. Repositories as a whole aren’t the problem, and a narrow aggregate repository can be useful on the write side.
 - Discussion prompt: “Which of your repositories protects a boundary, and which only forwards calls?”
 
-## Module 6: Vertical slices
+## Module 4: Vertical slices
 
 **Live demo:** show a standard MVC controller with a single action as one vertical slice, using the order history endpoint in [`checkpoints/step-1`](labs/lab-2-vertical-slices/checkpoints/step-1). Point out that the request is the route input and the response is defined next to the endpoint. Walk through the finished code here; you’ll build it with the room in Lab 2, step 1.
 
 The folder layout is your preference. Say so.
 
-## Module 7: Where coupling belongs
+## Module 5: Where coupling belongs
 
 Activity answers:
 
@@ -191,7 +191,7 @@ Activity answers:
 
 In the reference solution, the ticket changes one file, `Orders/v1/Get/Endpoint.cs`, and breaks no tests. In Lab 1, the obvious change also touched one file and broke three tests. **The count of files changed isn’t the point.** The difference is what else depended on the file.
 
-## Modules 9 and 10
+## Module 6: Benefits, trade-offs, and closing
 
 - State the costs plainly. Don’t sell slices as free.
 - Revisit the opening demo: adding the tracking number now means editing `Response.cs` and `Endpoint.cs` in one folder.

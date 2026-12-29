@@ -1,4 +1,4 @@
-# Module 2: Layered and Clean Architecture refresher
+# Module 1: Layered and Clean Architecture refresher
 
 **Time:** 30 minutes
 
@@ -35,8 +35,6 @@ Clean Architecture (and its relatives, Onion and Hexagonal) turns the dependenci
 - **Protect business rules:** keep them away from frameworks and databases.
 - **Allow testing:** swap the outside world for test doubles.
 
-These are good goals. Nothing in this workshop argues against them.
-
 ## Trace one request
 
 The sample solution in [Lab 1](../labs/lab-1-layered-app/README.md) uses Clean Architecture. A request travels like this:
@@ -59,7 +57,7 @@ Two separate decisions are easy to confuse:
 
 Clean Architecture governs **dependency direction**. Vertical slices govern **how code is grouped**. You can combine them: keep a `Domain` project that depends on nothing, and organize the application code by feature.
 
-What this workshop questions is **organizing by technical layer**: all the controllers in one place, all the services in another, all the repositories in a third.
+The goal of this workshop is to question the traditional approach of **organizing by technical layer**: all the controllers in one place, all the services in another, all the repositories in a third.
 
 ## Activity
 
@@ -68,4 +66,4 @@ Think about a codebase you work in.
 1. What are its top-level folders or projects called?
 2. Do those names tell a newcomer what the application **does**, or what it’s **built from**?
 
-Next: [Module 3, where layers hurt](02-where-layers-hurt.md)
+Next: [Module 2, where layers hurt](02-where-layers-hurt.md)

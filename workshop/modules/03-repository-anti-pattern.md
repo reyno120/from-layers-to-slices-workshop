@@ -1,4 +1,4 @@
-# Module 5: Debrief and the repository anti-pattern
+# Module 3: Debrief and the repository anti-pattern
 
 **Time:** 30 minutes
 
@@ -28,8 +28,6 @@ Nothing was wrong with the filter. It was in the wrong place, and nothing in the
 
 In this workshop, the **repository anti-pattern** is using a general-purpose repository as an application query layer, which centralizes unrelated read use cases behind shared methods.
 
-It is **not** a claim that repositories as a whole are an anti-pattern.
-
 ## Two ways these repositories grow
 
 ### The do-everything method
@@ -43,7 +41,7 @@ Task<List<Order>> GetOrdersAsync(
     CancellationToken ct = default);
 ```
 
-Flags and optional parameters serve many callers. The method takes on many reasons to change (Single Responsibility), and each new case means editing it (Open/Closed).
+Flags and optional parameters serve many callers. The method takes on many reasons to change (violating the Single Responsibility SOLID principle), and each new case means editing it (violating the Open/Closed principle).
 
 ### The method explosion
 
@@ -55,7 +53,7 @@ GetOrderHistoryWithItemsSinceAsync
 GetOrderHistoryForStatementAsync
 ```
 
-The class loses cohesion, and every consumer depends on a fat interface it mostly doesn’t use (Interface Segregation).
+The class loses cohesion, and every consumer depends on a fat interface it mostly doesn’t use (violating the Interface Segregation principle).
 
 If you fixed Lab 1 with a new method or a flag, you took the first step down one of these paths. It was a reasonable step. The question is where the tenth one leaves you.
 
@@ -63,22 +61,8 @@ If you fixed Lab 1 with a new method or a flag, you took the first step down one
 
 **Avoid general-purpose query repositories.** EF Core’s `DbContext` and `DbSet` already provide unit of work and repository behavior. Each read can query the database directly and ask for exactly what it needs.
 
-## The Domain-Driven Design distinction
-
-A **narrow** repository that loads and saves an aggregate can be useful on the write side. It protects the aggregate’s boundary.
-
-```csharp
-public interface IOrderAggregateRepository
-{
-    Task<Order?> GetAsync(int orderId, CancellationToken ct);
-    Task SaveAsync(Order order, CancellationToken ct);
-}
-```
-
-That is different from the general-purpose query repository described above. Reads can still query the database directly from the slice.
-
 ## Discuss
 
 > Which of your repositories protects a boundary, and which only forwards calls?
 
-Next: [Module 6, vertical slices](04-vertical-slices.md)
+Next: [Module 4, vertical slices](04-vertical-slices.md)

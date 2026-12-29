@@ -1,4 +1,4 @@
-# Module 7: Where coupling belongs
+# Module 5: Where coupling belongs
 
 **Time:** 30 minutes
 
@@ -14,8 +14,6 @@ Slices don’t remove coupling. They ask you to choose it on purpose.
 | Logging, auth, validation pipeline, error handling | Cross-cutting infrastructure | Consistency is the goal |
 | Queries, request and response shapes | The slice | They change for feature-specific reasons |
 | Code that merely looks alike | Duplicate it for now | It may diverge |
-
-A printable version is in the [one-page takeaway](../takeaway.md).
 
 ## DRY is about knowledge, not text
 

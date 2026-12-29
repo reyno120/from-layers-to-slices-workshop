@@ -18,6 +18,7 @@ You’ll start with a layered application, make a change to it, and see what tha
 - How organizing by layer affects coupling and code navigation
 - How to build a feature as a self-contained slice in ASP.NET Core
 - What belongs in a slice, in the domain, or in shared infrastructure
+- What code should and should not be shared
 - How to move a layered application to slices one feature at a time
 - When vertical slices are a poor fit
 
@@ -32,15 +33,14 @@ Complex domain modeling, advanced CQRS, materialized views and projections are o
 ## Agenda
 
 1. Welcome and framing
-2. [Layered and Clean Architecture refresher](workshop/modules/01-layered-architecture.md)
-3. [Where layers hurt](workshop/modules/02-where-layers-hurt.md)
+2. [Module 1: Layered and Clean Architecture refresher](workshop/modules/01-layered-architecture.md)
+3. [Module 2: Where layers hurt](workshop/modules/02-where-layers-hurt.md)
 4. **[Lab 1:](workshop/labs/lab-1-layered-app/README.md)** Make a change in a layered application
-5. [Debrief and the repository pattern](workshop/modules/03-repository-anti-pattern.md)
-6. [Vertical slices and the REPR pattern](workshop/modules/04-vertical-slices.md)
-7. [Where coupling belongs](workshop/modules/05-where-coupling-belongs.md)
+5. [Module 3: Debrief and the repository pattern](workshop/modules/03-repository-anti-pattern.md)
+6. [Module 4: Vertical slices and the REPR pattern](workshop/modules/04-vertical-slices.md)
+7. [Module 5: Where coupling belongs](workshop/modules/05-where-coupling-belongs.md)
 8. **[Lab 2:](workshop/labs/lab-2-vertical-slices/README.md)** Refactor to vertical slices
-9. [CQRS and other payoffs](workshop/modules/06-cqrs-and-trade-offs.md)
-10. [Trade-offs, adoption and wrap-up](workshop/modules/06-cqrs-and-trade-offs.md#costs)
+9. [Module 6: Benefits, trade-offs, and closing](workshop/modules/06-benefits-trade-offs-and-closing.md)
 
 Take away: [Where does this code go?](workshop/takeaway.md)
 

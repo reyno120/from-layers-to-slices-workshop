@@ -1,42 +1,31 @@
-# Modules 9 and 10: CQRS, trade-offs and adoption
+# Module 6: Benefits, trade-offs, and closing
 
 **Time:** 45 minutes
 
-## CQRS and other payoffs
+## Benefits for delivery and teams
 
-### CQRS comes almost free
+### Patterns that fit slices 
 
-Command Query Responsibility Segregation means treating writes and reads differently. Each slice is already a command or a query:
+CQRS (Command Query Responsibility Segregation) is one example. It treats writes and reads differently. In a slice, each feature is already either a command or a query:
 
-- **Queries**, like order history, project straight to a response.
-- **Commands**, like `CancelOrder`, go through the domain so the rules apply.
+- **Queries**, like order history, read data and return a response directly.
+- **Commands**, like `CancelOrder`, go through the domain so the business rules apply.
 
-No second database is needed.
+Vertical slice architecture lets each feature evolve and be optimized independently.
+
+It's surprising many other patterns also fit well with vertical slices.
 
 ### Smaller backlog items
 
-A change that stays inside one slice is easier to build, test and integrate in small batches.
+Most of us learn early on to build and test often, after small changes. When a test fails after ten lines, you know where to look. After a thousand, you don't. The same idea applies when you ship features: build, integrate and test often, in small batches.
+
+Vertical slices make that easier because a change inside one slice has a smaller blast radius. You can ship a focused change without waiting on work in other features, and if something breaks, there's less to search through.
+
+Slices don't remove the shared parts, though. A change to the domain or a migration still reaches other slices, and those changes need the same care as before.
 
 ### Parallel work, human or agent
 
 Separate slices mean fewer collisions between people, or coding agents, working at the same time. Shared files can still conflict: the domain, migrations and startup registration.
-
-## Costs
-
-State these plainly:
-
-- **Similar code may drift apart.** Duplication is a choice you need to keep revisiting.
-- **A shared rule can be missed** if it never reaches the domain.
-- **Handlers can swell into transaction scripts.** When a handler fills up with business decisions, move them into the domain.
-- **Consistency depends on team conventions.** The structure won’t enforce them for you.
-- **Some applications gain little.** Small CRUD apps, or systems with stable, heavily shared logic, may be fine as they are.
-
-## Adopting it at work
-
-1. Write **new** features as slices.
-2. Migrate old features **when you next change them**.
-3. Keep the old and new styles side by side. Delete layer code only when nothing uses it.
-4. Consider architecture tests, with a library such as NetArchTest or ArchUnitNET, to stop slices referencing each other.
 
 ## Close
 

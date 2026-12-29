@@ -128,4 +128,4 @@ Each checkpoint is a complete, buildable copy of the code **after** that step. O
 | [`checkpoints/step-4`](checkpoints/step-4) | `CancelOrder` added | 16 |
 | [`checkpoints/stretch`](checkpoints/stretch) | Cancellation reason | 17 |
 
-Next: [Module 6, CQRS and trade-offs](../../modules/06-cqrs-and-trade-offs.md)
+Next: [Module 6, benefits, trade-offs, and closing](../../modules/06-benefits-trade-offs-and-closing.md)

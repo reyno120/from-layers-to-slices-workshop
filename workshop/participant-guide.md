@@ -2,13 +2,12 @@
 
 Work through the workshop in this order, on your own or alongside a live session. Times are a guide.
 
-> Coupling isn’t bad. What matters is where you put it.
-
 ## By the end you can
 
 1. Explain the coupling and navigation costs of organizing by technical layer.
-2. Build a feature as a self-contained slice in ASP.NET Core.
+2. Build a feature as a self-contained slice in any application.
 3. Decide what belongs in a slice, in the domain, or in shared infrastructure.
+4. Recognize what code should be duplicated rather than shared to avoid coupling.
 4. Refactor a layered application to slices one feature at a time.
 5. Say when vertical slices are a poor fit.
 
@@ -32,7 +31,7 @@ If `dotnet test` complains about VSTest, you’re running it from outside `works
 | 6 | Read [Vertical slices](modules/04-vertical-slices.md) | 60 min |
 | 7 | Read [Where coupling belongs](modules/05-where-coupling-belongs.md) | 30 min |
 | 8 | **[Lab 2: Refactor to vertical slices](labs/lab-2-vertical-slices/README.md)** | 90 min |
-| 9 | Read [CQRS, trade-offs and adoption](modules/06-cqrs-and-trade-offs.md) | 45 min |
+| 9 | Read [Benefits, trade-offs, and closing](modules/06-benefits-trade-offs-and-closing.md) | 45 min |
 | 10 | Keep the [one-page takeaway](takeaway.md) | |
 
 That’s about 6.5 hours. If you’re working alone, spread it over a few sittings; the end of each step is a good place to stop.
